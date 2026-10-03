@@ -7,15 +7,20 @@ public class Parity2 {
         int loop = 1;
         while (loop == 1) {
             int num = Integer.parseInt(JOptionPane.showInputDialog("Digite um número(Digite 0 para sair): "));
-
-            if (num % 2 == 0) {
-                if (num == 0)
-                    loop = 0;
-                JOptionPane.showMessageDialog(null, "Este número é par!");
+            if (num == 0) {
+                loop = 0;
             } else {
-                JOptionPane.showMessageDialog(null, "Esse número é ímpar!");
+                parity(num);
             }
+        }
+    }
 
+    public static void parity(int num) {
+        if (num % 2 == 0) {
+
+            JOptionPane.showMessageDialog(null, "Este número é par!");
+        } else {
+            JOptionPane.showMessageDialog(null, "Esse número é ímpar!");
         }
     }
 }

@@ -1,4 +1,4 @@
-package Listas;
+package Listas.Polimorfismo;
 
 public class SMSNotifier extends BaseNotifier {
     public SMSNotifier() {

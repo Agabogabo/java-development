@@ -1,4 +1,4 @@
-package Listas;
+package Listas.Polimorfismo;
 
 public class EmailNotifier extends BaseNotifier {
     public EmailNotifier() {
